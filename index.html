@@ -1,14 +1,89 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-br">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Position no CSS</title>
 </head>
+
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+  <header id="header">
+    <div class="header-container">
+    <nav>
+      <ul>
+        <li>
+          <a href="#header">Home</a>
+        </li>
+        <li>
+          <a href="#static">Position: static</a>
+        </li>
+        <li>
+          <a href="#relative">Position: relative</a>
+        </li>
+        <li>
+          <a href="#absolute">Position: absolute</a>
+        </li>
+        <li>
+          <a href="#fixed">Position: fixed</a>
+        </li>
+      </ul>
+    </nav>
+
+    <h1>Position no CSS</h1>
+  </div>
+  </header>
+
+  <main>
+    <div class="main-container">
+      <section id="static">
+        <h2>Position: static</h2>
+        <p>No CSS, a propriedade <strong>position</strong> define como um elemento é posicionado na página. Quando utilizamos o valor <strong>static</strong>, estamos aplicando o comportamento padrão de posicionamento dos elementos HTML. Isso significa que o elemento será exibido de acordo com o fluxo normal do documento, ou seja, um elemento após o outro, sem qualquer tipo de deslocamento manual. Elementos com position: static não respondem às propriedades de posicionamento como <strong>top, right, bottom e left</strong>, pois não são retirados do fluxo natural da página. Esse tipo de posicionamento é ideal quando você não precisa ajustar manualmente a posição de um elemento, mantendo assim um layout mais previsível e organizado.  Em resumo, o position: static é o modo de posicionamento padrão no CSS e é usado para garantir que os elementos sigam a ordem natural do código, sem sobreposição ou deslocamento.
+          </p>
+       
+      </section>
+
+      <section id="relative">
+        <h2>Position: relative</h2>
+        <p>No CSS, a propriedade <strong>position: relative</strong> é usada para posicionar um elemento em relação à sua posição original no fluxo normal da página. Isso significa que o elemento permanece ocupando o mesmo espaço que teria normalmente, mas pode ser movido utilizando as propriedades top, right, bottom e left. Por exemplo, se você definir position: relative; top: 10px; left: 20px;, o elemento será deslocado 10 pixels para baixo e 20 pixels para a direita, mas o espaço que ele ocupa no layout continuará o mesmo. Além disso, quando um elemento é definido como position: relative, ele pode servir como referência para elementos filhos com position: absolute. Em resumo, position: relative é útil quando você quer ajustar a posição de um elemento de forma sutil, sem tirá-lo do fluxo do layout, ou quando precisa criar um contexto de posicionamento para outros elementos.
+        </p>
+        <div></div>
+        <div class="azul"></div>
+        <div></div>
+        
+      </section>
+  
+      <section id="absolute">
+        <h2>Position: absolute</h2>
+        <p>No CSS, a propriedade<strong> position: absolute</strong> é usada para posicionar um elemento de forma precisa dentro da página. Quando um elemento tem position: absolute, ele é removido do fluxo normal do documento, ou seja, não ocupa mais espaço no layout e pode ser colocado em qualquer lugar da tela.
+        O posicionamento do elemento é definido pelas propriedades top, right, bottom e left, mas ele é sempre calculado em relação ao ancestral mais próximo que tenha uma posição diferente de static. Se não houver nenhum ancestral posicionado, o elemento será posicionado em relação à página inteira.
+         Esse tipo de posicionamento é útil quando você precisa colocar elementos em locais específicos, como caixas de texto, ícones ou menus sobrepostos. No entanto, deve ser usado com cuidado, pois pode afetar a responsividade e o alinhamento do layout.</p>
+        <div></div>
+        <div class="azul"></div>
+        <div></div>
+        
+      </section>
+  
+      <section id="fixed">
+        <h2>Position: fixed</h2>
+
+        <p>No CSS, a propriedade <strong>position: fixed</strong> é usada para fixar um elemento em uma posição específica da tela, independentemente do scroll da página. Isso significa que, mesmo que o usuário role o conteúdo para cima ou para baixo, o elemento permanecerá sempre visível no mesmo lugar da janela do navegador. O posicionamento é definido pelas propriedades top, right, bottom e left, e a referência é sempre a área visível da janela (viewport), e não o restante da página.
+        Esse tipo de posicionamento é muito usado em elementos como cabeçalhos fixos, botões de voltar ao topo, barras de navegação ou avisos que devem permanecer sempre acessíveis. No entanto, é importante usar com moderação para não prejudicar a usabilidade ou a visualização do conteúdo.
+        </p>
+        <div></div>
+        <div class="azul"></div>
+        <div></div>
+        
+
+        
+      </section>
+    </div>
+  </main>
+
 </body>
+
 </html>
